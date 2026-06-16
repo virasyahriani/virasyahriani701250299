@@ -1,0 +1,396 @@
+# Kode HTML Formulir BPJS Ketenagakerjaan Lengkap
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulir BPJS Ketenagakerjaan</title>
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#ececec;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    width:1050px;
+    margin:auto;
+    background:#fff;
+    padding:20px;
+    border:1px solid #bbb;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.logo img{
+    width:240px;
+}
+
+.form-box{
+    width:90px;
+    border:1px solid #999;
+    text-align:center;
+    font-size:12px;
+    padding:10px 0;
+}
+
+.title{
+    text-align:center;
+    font-size:14px;
+    font-weight:bold;
+    margin-top:10px;
+    line-height:1.4;
+}
+
+.top-option{
+    display:flex;
+    justify-content:flex-end;
+    gap:30px;
+    margin:10px 0;
+    font-size:13px;
+}
+
+.circle{
+    width:14px;
+    height:14px;
+    border:1px solid #777;
+    border-radius:50%;
+    display:inline-block;
+    margin-right:5px;
+    vertical-align:middle;
+}
+
+.section{
+    background:#008000;
+    color:white;
+    padding:5px 10px;
+    font-weight:bold;
+    margin-top:10px;
+    font-size:13px;
+}
+
+.row{
+    display:flex;
+    align-items:flex-start;
+    margin:5px 0;
+    font-size:12px;
+}
+
+.label{
+    width:190px;
+}
+
+.small-label{
+    font-size:10px;
+    color:#555;
+}
+
+.boxes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1px;
+}
+
+.box{
+    width:18px;
+    height:18px;
+    border:1px solid #aaa;
+}
+
+.long-line{
+    width:760px;
+    border:1px solid #aaa;
+    height:22px;
+}
+
+textarea{
+    width:760px;
+    height:55px;
+    border:1px solid #aaa;
+    resize:none;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+    font-size:12px;
+}
+
+th,td{
+    border:1px solid #999;
+    padding:4px;
+}
+
+th{
+    background:#efefef;
+}
+
+.signature{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.sign-box{
+    flex:1;
+    border:1px solid #999;
+    height:150px;
+    text-align:center;
+    font-size:12px;
+    padding-top:8px;
+}
+
+.footer-note{
+    margin-top:10px;
+    font-size:11px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <div class="logo">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.wCWIp2M7PYn83VlCcnOZ7AHaEJ?r=0&w=500&h=280&rs=1&pid=ImgDetMain&o=7&rm=3">
+    </div>
+
+    <div class="form-box">
+        Formulir<br><br>
+        <b>1a</b>
+    </div>
+</div>
+
+<div class="title">
+PENDAFTARAN TENAGA KERJA DAN PEMBERITAHUAN PERUBAHAN<br>
+IDENTITAS TENAGA KERJA DAN SUSUNAN KELUARGA
+</div>
+
+<div class="top-option">
+<div><span class="circle"></span>Pendaftaran Baru</div>
+<div><span class="circle"></span>Perubahan Data</div>
+</div>
+
+<div class="section">BAGIAN I : IDENTITAS TENAGA KERJA</div>
+
+<div class="row">
+<div class="label">Apakah sebelumnya anda sudah menjadi peserta Jamsostek / BPJS Ketenagakerjaan ?</div>
+<div><span class="circle"></span>Belum</div>
+<div style="margin-left:20px"><span class="circle"></span>Sudah</div>
+</div>
+
+<div class="row">
+<div class="label">Bila sudah, mohon lengkapi Nomor KPJ anda:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Nama Perusahaan:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Nomor Induk Karyawan:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Nama Lengkap Tenaga Kerja:</div>
+<div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+<div class="small-label">Nama Depan</div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Tempat / Tanggal Lahir:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+<div style="margin:0 10px">/</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div>
+</div>
+<div style="margin:0 5px">tgl</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div>
+</div>
+<div style="margin:0 5px">bulan</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+<div style="margin-left:5px">tahun</div>
+</div>
+
+<div class="row">
+<div class="label">Jenis Kelamin:</div>
+<div><span class="circle"></span>Laki-laki</div>
+<div style="margin-left:20px"><span class="circle"></span>Perempuan</div>
+</div>
+
+<div class="row">
+<div class="label">Golongan Darah:</div>
+<div><span class="circle"></span>O</div>
+<div style="margin-left:10px"><span class="circle"></span>A</div>
+<div style="margin-left:10px"><span class="circle"></span>B</div>
+<div style="margin-left:10px"><span class="circle"></span>AB</div>
+</div>
+
+<div class="row">
+<div class="label">Status Pernikahan:</div>
+<div><span class="circle"></span>Belum menikah</div>
+<div style="margin-left:20px"><span class="circle"></span>Menikah</div>
+</div>
+
+<div class="row">
+<div class="label">Identitas Diri:</div>
+<div><span class="circle"></span>KTP</div>
+<div style="margin-left:20px"><span class="circle"></span>Paspor</div>
+</div>
+
+<div class="row">
+<div class="label">Nomor Identitas Diri:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">NPWP:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Nama Ibu Kandung:</div>
+<div class="long-line"></div>
+</div>
+
+<div class="row">
+<div class="label">Alamat Lengkap:</div>
+<textarea></textarea>
+</div>
+
+<div class="row">
+<div class="label">Alamat Surat Menyurat:</div>
+<textarea></textarea>
+</div>
+
+<div class="row">
+<div class="label">No. Telepon Rumah:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">No. Telepon Kantor:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">No. HP:</div>
+<div class="boxes">
+<div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+</div>
+
+<div class="row">
+<div class="label">Alamat email:</div>
+<div class="long-line"></div>
+</div>
+
+<div class="row">
+<div class="label">Nama Bank:</div>
+<div class="long-line"></div>
+</div>
+
+<div class="row">
+<div class="label">Nomor Rekening Bank:</div>
+<div class="long-line"></div>
+</div>
+
+<div class="section">BAGIAN II : SUSUNAN KELUARGA</div>
+
+<table>
+<tr>
+<th>Hubungan Keluarga</th>
+<th>Nama Anggota Keluarga</th>
+<th>Tgl Lahir</th>
+<th>Jenis Kelamin</th>
+<th>Golongan Darah</th>
+<th>Keterangan</th>
+</tr>
+
+<tr>
+<td>Istri / Suami</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>Anak</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>Anak</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>Anak</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+<div class="signature">
+<div class="sign-box">Cap Jempol Kiri</div>
+<div class="sign-box">Tanda Tangan Tenaga Kerja</div>
+<div class="sign-box">Pas Foto 2x3</div>
+<div class="sign-box">Diterima oleh petugas BPJS<br><br><br>Ttd / Cap</div>
+</div>
+
+<div class="footer-note">
+Keterangan: Seluruh informasi wajib diisi secara lengkap, isi dengan silang atau centang pada isian berbentuk lingkaran.
+</div>
+
+</div>
+
+</body>
+</html>
+```
